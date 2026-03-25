@@ -225,6 +225,7 @@ Wireless routers which are compatible with [LibreCMC](https://librecmc.org/) and
 * [Binance Exchange](https://www.binance.com/en/register?ref=Q93IAC37)
 * [Bitfinex](https://www.bitfinex.com/sign-up?refcode=19-lHYAit) - good and solid centralized exchange
 * [Poloniex Crypto exchange](https://poloniex.com/signup?c=Z8MM6FB6)
+* [BitcoinVN](https://bitcoinvn.io) - non-custodial instant exchange with 103+ assets, no sign-up required for basic swaps. Operating since 2014.
 
 # Cybersecurity and Cryptography
 
